@@ -9,7 +9,7 @@ import android.widget.Toast;
 
 import androidx.appcompat.app.AppCompatActivity;
 
-import com.example.qld.R;
+import com.example.qldiem.R;
 import com.example.qld.database.DatabaseManager;
 import com.example.qld.models.Student;
 import com.example.qld.models.User;

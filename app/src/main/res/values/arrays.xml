@@ -11,4 +11,10 @@
         <item>Lecturer</item>
         <item>Student</item>
     </string-array>
+    
+    <string-array name="score_types">
+        <item>Điểm chuyên cần</item>
+        <item>Điểm giữa kỳ</item>
+        <item>Điểm cuối kỳ</item>
+    </string-array>
 </resources>

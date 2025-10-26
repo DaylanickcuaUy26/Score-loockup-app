@@ -11,7 +11,7 @@ import androidx.appcompat.app.AppCompatActivity;
 import androidx.recyclerview.widget.LinearLayoutManager;
 import androidx.recyclerview.widget.RecyclerView;
 
-import com.example.qld.R;
+import com.example.qldiem.R;
 import com.example.qld.adapters.ScoreAdapter;
 import com.example.qld.database.DatabaseManager;
 import com.example.qld.models.Score;

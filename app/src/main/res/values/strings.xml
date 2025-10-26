@@ -37,4 +37,9 @@
     <string name="success">Thành công</string>
     <string name="error">Lỗi</string>
     <string name="confirm_delete">Bạn có chắc muốn xóa?</string>
+    
+    <!-- Selection strings -->
+    <string name="select_student">Chọn sinh viên</string>
+    <string name="select_subject">Chọn môn học</string>
+    <string name="select_score_type">Chọn loại điểm</string>
 </resources>

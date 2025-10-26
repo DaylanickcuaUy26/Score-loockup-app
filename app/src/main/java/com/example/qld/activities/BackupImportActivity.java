@@ -14,7 +14,7 @@ import androidx.appcompat.app.AppCompatActivity;
 import androidx.core.app.ActivityCompat;
 import androidx.core.content.ContextCompat;
 
-import com.example.qld.R;
+import com.example.qldiem.R;
 import com.example.qld.database.DatabaseManager;
 import com.example.qld.models.Score;
 import com.example.qld.models.Student;

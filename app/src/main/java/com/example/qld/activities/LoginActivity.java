@@ -9,7 +9,7 @@ import android.widget.Toast;
 
 import androidx.appcompat.app.AppCompatActivity;
 
-import com.example.qld.R;
+import com.example.qldiem.R;
 import com.example.qld.database.DatabaseManager;
 import com.example.qld.models.User;
 import com.example.qld.utils.ErrorHandler;
@@ -33,7 +33,7 @@ public class LoginActivity extends AppCompatActivity {
         // Initialize views
         etUsername = findViewById(R.id.et_username);
         etPassword = findViewById(R.id.et_password);
-        btnLogin = findViewById(R.id.btn_login);
+        btnLogin = findViewById(R.id.btnLogin);
 
         // Initialize database manager and session manager
         dbManager = new DatabaseManager(this);

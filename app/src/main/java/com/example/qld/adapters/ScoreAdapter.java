@@ -9,7 +9,7 @@ import android.widget.TextView;
 import androidx.annotation.NonNull;
 import androidx.recyclerview.widget.RecyclerView;
 
-import com.example.qld.R;
+import com.example.qldiem.R;
 import com.example.qld.models.Score;
 
 import java.util.List;

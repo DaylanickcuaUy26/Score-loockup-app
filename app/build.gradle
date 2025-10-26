@@ -3,7 +3,7 @@ plugins {
 }
 
 android {
-    namespace 'com.example.qld'
+    namespace 'com.example.qldiem'
     compileSdk 36
 
     defaultConfig {

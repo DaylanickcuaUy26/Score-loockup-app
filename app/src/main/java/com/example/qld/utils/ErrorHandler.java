@@ -7,7 +7,7 @@ import android.widget.Toast;
 
 import androidx.core.content.ContextCompat;
 
-import com.example.qld.R;
+import com.example.qldiem.R;
 import com.google.android.material.snackbar.Snackbar;
 
 /**
