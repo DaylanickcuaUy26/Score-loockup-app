@@ -38,8 +38,13 @@
     <string name="error">Lỗi</string>
     <string name="confirm_delete">Bạn có chắc muốn xóa?</string>
     
+<<<<<<< HEAD
     <!-- Selection strings -->
     <string name="select_student">Chọn sinh viên</string>
+=======
+    <!-- Add Score Activity -->
+    <string name="select_student">Chọn học sinh</string>
+>>>>>>> 2f1061a
     <string name="select_subject">Chọn môn học</string>
     <string name="select_score_type">Chọn loại điểm</string>
 </resources>

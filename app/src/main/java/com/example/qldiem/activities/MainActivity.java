@@ -64,6 +64,12 @@ public class MainActivity extends AppCompatActivity implements View.OnClickListe
     
     // CardView cho chức năng quản lý tài khoản
     private CardView cardTaiKhoan;
+    
+    // CardView cho chức năng thông tin cá nhân
+    private CardView cardProfile;
+    
+    // CardView cho chức năng đăng xuất
+    private CardView cardLogout;
 
     /**
      * Hàm khởi tạo activity màn hình chính, thiết lập giao diện và kiểm tra đăng nhập
@@ -116,6 +122,8 @@ public class MainActivity extends AppCompatActivity implements View.OnClickListe
         cardDiem = findViewById(R.id.cardDiem);
         cardEvent = findViewById(R.id.cardEvent);
         cardTaiKhoan = findViewById(R.id.cardTaiKhoan);
+        cardProfile = findViewById(R.id.cardProfile);
+        cardLogout = findViewById(R.id.cardLogout);
 
         // Set click listeners
         cardSinhVien.setOnClickListener(this);
@@ -125,6 +133,8 @@ public class MainActivity extends AppCompatActivity implements View.OnClickListe
         cardDiem.setOnClickListener(this);
         cardEvent.setOnClickListener(this);
         cardTaiKhoan.setOnClickListener(this);
+        cardProfile.setOnClickListener(this);
+        cardLogout.setOnClickListener(this);
 
         // Ẩn các chức năng theo quyền
         setupPermissions();
@@ -204,6 +214,10 @@ public class MainActivity extends AppCompatActivity implements View.OnClickListe
             startActivity(new Intent(this, EventActivity.class));
         } else if (id == R.id.cardTaiKhoan) {
             startActivity(new Intent(this, TaiKhoanActivity.class));
+        } else if (id == R.id.cardProfile) {
+            startActivity(new Intent(this, ProfileActivity.class));
+        } else if (id == R.id.cardLogout) {
+            logout();
         }
     }
 

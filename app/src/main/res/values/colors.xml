@@ -16,7 +16,11 @@
     <color name="colorTextPrimary">#212121</color>
     <color name="colorTextSecondary">#757575</color>
     
+<<<<<<< HEAD
     <!-- Additional colors -->
+=======
+    <!-- Additional Colors -->
+>>>>>>> 2f1061a
     <color name="background_color">#F5F5F5</color>
     <color name="text_primary">#212121</color>
     <color name="text_secondary">#757575</color>

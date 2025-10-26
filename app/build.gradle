@@ -7,7 +7,7 @@ android {
     compileSdk 36
 
     defaultConfig {
-        applicationId "com.example.qld"
+        applicationId "com.example.qldiem"
         minSdk 24
         targetSdk 36
         versionCode 1
